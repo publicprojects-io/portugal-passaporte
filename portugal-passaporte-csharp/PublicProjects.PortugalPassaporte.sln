@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.PortugalPassaporte", "src\PublicProjects.PortugalPassaporte\PublicProjects.PortugalPassaporte.csproj", "{13C4CDD6-359B-5ECC-B3FE-A37B29C3FFD7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PublicProjects.PortugalPassaporte.Tests", "tests\PublicProjects.PortugalPassaporte.Tests\PublicProjects.PortugalPassaporte.Tests.csproj", "{CD62DE3C-EAAB-5A6E-AE35-CAE91FEFC5DA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{13C4CDD6-359B-5ECC-B3FE-A37B29C3FFD7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13C4CDD6-359B-5ECC-B3FE-A37B29C3FFD7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{13C4CDD6-359B-5ECC-B3FE-A37B29C3FFD7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{13C4CDD6-359B-5ECC-B3FE-A37B29C3FFD7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CD62DE3C-EAAB-5A6E-AE35-CAE91FEFC5DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CD62DE3C-EAAB-5A6E-AE35-CAE91FEFC5DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CD62DE3C-EAAB-5A6E-AE35-CAE91FEFC5DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CD62DE3C-EAAB-5A6E-AE35-CAE91FEFC5DA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A2E236AF-D118-597C-8417-6F145E646FAA}
+	EndGlobalSection
+EndGlobal
