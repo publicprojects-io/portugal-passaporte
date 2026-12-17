@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "portugal-passaporte"
+crate = "portugal-passaporte"
+owner_team = "publicprojects-io/portugal-passaporte-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "Portugal"
+name_en = "Portugal"
+iso = "PT"
+
+[identifier]
+name = "Passaporte"
+name_en = "National Passport Number"
+reference_title = "Portuguese passport"
+reference_url = "https://en.wikipedia.org/wiki/Portuguese_passport"
+description = "Uniform optical-model passport identified by one letter and six digits — position 1 is a letter [A-Z] and positions 2–7 are digits [0-9]."
+where_found = "Portuguese passport, printed on the data page and in the machine-readable zone."
+format = "1 letter [A-Z] and 6 digits [0-9]."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (tasks.md P43-T3)"

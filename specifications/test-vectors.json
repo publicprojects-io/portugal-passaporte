@@ -1,0 +1,45 @@
+{
+  "identifier": "portugal-passaporte",
+  "crate": "portugal-passaporte",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "C123456",
+      "expected": "Ok",
+      "compact": "C123456"
+    },
+    {
+      "id": "TV-2",
+      "input": "C12345",
+      "expected": "Length",
+      "compact": "C12345"
+    },
+    {
+      "id": "TV-3",
+      "input": "0123456",
+      "expected": "Structure",
+      "compact": "0123456"
+    },
+    {
+      "id": "TV-4",
+      "input": "§123456",
+      "expected": "Characters",
+      "compact": "§123456"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "C123456",
+      "compact": "C123456"
+    }
+  ]
+}

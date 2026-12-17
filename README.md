@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/portugal-passaporte-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/portugal-passaporte-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/portugal-passaporte-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Portuguese passport](https://en.wikipedia.org/wiki/Portuguese_passport)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`portugal-passaporte-c`](portugal-passaporte-c/) | [README](portugal-passaporte-c/README.md) | [spec](portugal-passaporte-c/spec/index.md) |
-| C++ | [`portugal-passaporte-cpp`](portugal-passaporte-cpp/) | [README](portugal-passaporte-cpp/README.md) | [spec](portugal-passaporte-cpp/spec/index.md) |
-| C# | [`portugal-passaporte-csharp`](portugal-passaporte-csharp/) | [README](portugal-passaporte-csharp/README.md) | [spec](portugal-passaporte-csharp/spec/index.md) |
-| Elixir | [`portugal-passaporte-elixir`](portugal-passaporte-elixir/) | [README](portugal-passaporte-elixir/README.md) | [spec](portugal-passaporte-elixir/spec/index.md) |
-| Go | [`portugal-passaporte-go`](portugal-passaporte-go/) | [README](portugal-passaporte-go/README.md) | [spec](portugal-passaporte-go/spec/index.md) |
-| Java | [`portugal-passaporte-java`](portugal-passaporte-java/) | [README](portugal-passaporte-java/README.md) | [spec](portugal-passaporte-java/spec/index.md) |
-| JavaScript | [`portugal-passaporte-javascript`](portugal-passaporte-javascript/) | [README](portugal-passaporte-javascript/README.md) | [spec](portugal-passaporte-javascript/spec/index.md) |
-| Kotlin | [`portugal-passaporte-kotlin`](portugal-passaporte-kotlin/) | [README](portugal-passaporte-kotlin/README.md) | [spec](portugal-passaporte-kotlin/spec/index.md) |
-| PHP | [`portugal-passaporte-php`](portugal-passaporte-php/) | [README](portugal-passaporte-php/README.md) | [spec](portugal-passaporte-php/spec/index.md) |
-| Python | [`portugal-passaporte-python`](portugal-passaporte-python/) | [README](portugal-passaporte-python/README.md) | [spec](portugal-passaporte-python/spec/index.md) |
-| Ruby | [`portugal-passaporte-ruby`](portugal-passaporte-ruby/) | [README](portugal-passaporte-ruby/README.md) | [spec](portugal-passaporte-ruby/spec/index.md) |
-| Rust | [`portugal-passaporte-rust`](portugal-passaporte-rust/) | [README](portugal-passaporte-rust/README.md) | [spec](portugal-passaporte-rust/spec/index.md) |
-| Swift | [`portugal-passaporte-swift`](portugal-passaporte-swift/) | [README](portugal-passaporte-swift/README.md) | [spec](portugal-passaporte-swift/spec/index.md) |
-| TypeScript | [`portugal-passaporte-typescript`](portugal-passaporte-typescript/) | [README](portugal-passaporte-typescript/README.md) | [spec](portugal-passaporte-typescript/spec/index.md) |
-| Zig | [`portugal-passaporte-zig`](portugal-passaporte-zig/) | [README](portugal-passaporte-zig/README.md) | [spec](portugal-passaporte-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/portugal-passaporte`](https://github.com/publicprojects-io/portugal-passaporte),
+administered by the `publicprojects-io/portugal-passaporte-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).
