@@ -1,6 +1,6 @@
 {
   "name": "@publicprojects/portugal-passaporte-with-javascript",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Validate the National Passport Number of Portugal: format, embedded date and check digit where published. Vanilla JavaScript, no dependencies.",
   "keywords": [
     "national-identifier",

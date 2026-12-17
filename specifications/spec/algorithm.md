@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: National Passport Number (Portugal)"
 identifier: portugal-passaporte
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -152,5 +152,5 @@ function is_upper_alnum(s):
 
 ## Source
 
-The reference implementation is section `portugal-passaporte` of `generator/defs/portugal-passaporte/defs/rust.rs` in the Rust
+The reference implementation is section `portugal-passaporte` of `portugal-passaporte/defs/rust.rs` in the Rust
 generator, emitted as the crate [`portugal-passaporte`](https://github.com/publicprojects-io/portugal-passaporte/tree/main/implementations/rust).

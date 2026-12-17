@@ -1,7 +1,7 @@
 ---
 title: "Specification: National Passport Number (Portugal)"
 identifier: portugal-passaporte
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | National Passport Number — Passaporte |
 | Country | Portugal, ISO 3166 code `PT` |
 | Slug | `portugal-passaporte` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`portugal-passaporte`](https://github.com/publicprojects-io/portugal-passaporte/tree/main/implementations/rust) (Rust) |
 
